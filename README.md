@@ -2,6 +2,8 @@
 
 A dark Neovim colorscheme.
 
+[![asciicast](assets/demo.gif)](https://asciinema.org/a/5DNcYU3X1Uac4uq1)
+
 ```
 :colorscheme implicitly            -- phosphor
 :colorscheme implicitly-phosphor
